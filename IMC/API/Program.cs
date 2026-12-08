@@ -108,5 +108,11 @@ app.MapPut("/api/imc/alterar/{id}",
     return Results.Ok(registroEncontrado);
 });
 
+//GET /imc/listarporstatus
+app.MapGet("/api/imc/listarporstatus/{classificacao}", ([FromServices] AppDataContext ctx, [FromRoute] string classificacao) =>
+{
+    return Results.Ok(ctx.Registros.Where(x => x.Classificacao == classificacao));
+});
+
 app.UseCors("Acesso Total");
 app.Run();

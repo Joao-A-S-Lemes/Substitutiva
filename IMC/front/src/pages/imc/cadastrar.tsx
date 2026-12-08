@@ -23,10 +23,10 @@ function RegistroCadastrar() {
         <label>Nome: </label>
         <input type="text" value={nome}
                onChange={(e) => setNome(e.target.value)} />
-        <label> Altura: </label>
+        <label> Altura (m): </label>
         <input type="number" value={altura}
                onChange={(e) => setAltura(e.target.value)} />
-        <label> Peso: </label>
+        <label> Peso (kg): </label>
         <input type="number" value={peso}
                onChange={(e) => setPeso(e.target.value)} />
         <button type="submit">Cadastrar</button>
