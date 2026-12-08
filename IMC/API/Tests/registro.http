@@ -1,0 +1,24 @@
+### Cadastrar
+POST http://localhost:5021/api/imc/cadastrar
+Content-Type: application/json
+
+{
+  "nome": "Pedro Paulo",
+  "altura": 2.10,
+  "peso": 150
+}
+
+### Listar
+GET http://localhost:5021/api/imc/listar
+
+### Listar por Classificação
+GET http://localhost:5021/api/imc/listarporstatus/Normal
+
+### Alterar
+PUT http://localhost:5021/api/imc/alterar/2
+Content-Type: application/json
+
+{
+  "altura": 1.70,
+  "peso": 65
+}
